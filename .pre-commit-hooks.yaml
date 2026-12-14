@@ -1,0 +1,7 @@
+- id: cross-os-lint
+  name: cross-os-lint
+  description: Check filenames for Windows/macOS/Linux portability, case collisions, reserved names, and MAX_PATH limits
+  entry: cross-os-lint
+  language: python
+  pass_filenames: false
+  always_run: true

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross-os-lint"
+version = "0.1.0"
+description = "Catch Windows/macOS/Linux filename, case-collision, reserved-name, and path-length bugs in CI before they break checkouts. Zero dependencies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Rasmi Ranjan Sahoo" },
+]
+keywords = [
+    "lint",
+    "filename",
+    "cross-platform",
+    "windows",
+    "macos",
+    "case-collision",
+    "git",
+    "ci",
+    "longpaths",
+    "pre-commit",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/rasmis1235/cross-os-lint-py"
+Repository = "https://github.com/rasmis1235/cross-os-lint-py"
+Issues = "https://github.com/rasmis1235/cross-os-lint-py/issues"
+
+[project.scripts]
+cross-os-lint = "cross_os_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
